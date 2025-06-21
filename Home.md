@@ -1,13 +1,13 @@
 Welcome to the ft-transcendence wiki!
 
 ## フロントエンド(SPA)
-https://qiita.com/alt_yamamoto/items/2fbd63ee77d87dd727f7
-https://zenn.dev/gagaga/articles/vanilla-spa-yattarude
-https://note.com/opst_mkrydik/n/n337d2b2ca9dd
+[Vanilla JS SPA](https://qiita.com/alt_yamamoto/items/2fbd63ee77d87dd727f7)
+[Vanilla JS SPA](https://zenn.dev/gagaga/articles/vanilla-spa-yattarude)
+[Vanilla JS SPA](https://note.com/opst_mkrydik/n/n337d2b2ca9dd)
 
 ## バックエンド(fastify)
 [fastify チュートリアル](https://fastify.dev/docs/latest/Guides/Getting-Started/)
-https://dev.to/faraib/basic-crud-with-prisma-fastify-and-node-4lk3
+[Basic CRUD with Prisma, Fastify and Node](https://dev.to/faraib/basic-crud-with-prisma-fastify-and-node-4lk3)
 
 ## Typescript
 [サバイバル TypeScript](https://typescriptbook.jp/)
