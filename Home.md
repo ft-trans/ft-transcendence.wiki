@@ -1,7 +1,7 @@
 Welcome to the ft-transcendence wiki!
 
 ## フロントエンド(SPA)
-[Vanilla JS SPA](https://qiita.com/alt_yamamoto/items/2fbd63ee77d87dd727f7)
+[Vanilla JS SPA](https://qiita.com/alt_yamamoto/items/2fbd63ee77d87dd727f7) \n
 [Vanilla JS SPA](https://zenn.dev/gagaga/articles/vanilla-spa-yattarude)
 [Vanilla JS SPA](https://note.com/opst_mkrydik/n/n337d2b2ca9dd)
 
